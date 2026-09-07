@@ -1,0 +1,19 @@
+:root{
+--radius-xs:6px;--radius-sm:10px;--radius-md:16px;--radius-lg:24px;--radius-xl:32px;--radius-pill:999px;--radius-circle:50%;
+--radius-card:var(--radius-lg);
+--radius-control:var(--radius-pill);
+--radius-media:var(--radius-lg);
+
+--border-width:2px;/* @kind spacing */
+--border-width-thick:3px;/* @kind spacing */
+
+--shadow-xs:0 1px 2px rgba(18,41,77,.08);
+--shadow-sm:0 2px 8px rgba(18,41,77,.08);
+--shadow-md:0 8px 24px rgba(18,41,77,.10);
+--shadow-lg:0 18px 48px rgba(18,41,77,.16);
+--shadow-cta:0 8px 20px rgba(217,154,36,.32);
+--shadow-inset-sky:inset 0 0 0 2px var(--sky-200);
+--ring-focus:0 0 0 3px rgba(59,124,232,.35);
+--scrim-photo:linear-gradient(180deg,rgba(18,41,77,0) 40%,rgba(18,41,77,.72) 100%);/* @kind color */
+--blur-glass:blur(10px);/* @kind other */
+}

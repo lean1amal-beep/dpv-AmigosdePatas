@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Landing page — Amigos de Patas" description="One-page pet grooming landing page: navy hero, service grid, testimonial, WhatsApp CTA." -->
+<helmet><script src="./ds-base.js"></script><style>body{margin:0}a{color:var(--link);text-decoration:none}a:hover{color:var(--link-hover)}</style></helmet>
+<div style="font-family:var(--font-sans);color:var(--text-body);background:var(--surface-page)">
+<header style="position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border-soft)">
+<div style="max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.Logo" src="../../assets/logo-amigos-de-patas.jpg" size="52" hint-size="240px,52px"></x-import>
+<nav style="display:flex;align-items:center;gap:24px">
+<a href="#servicos" style="font-family:var(--font-sans);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--navy-800)">Serviços</a>
+<a href="#depoimentos" style="font-family:var(--font-sans);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--navy-800)">Depoimentos</a>
+<a href="#contato" style="font-family:var(--font-sans);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--navy-800)">Contato</a>
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.Button" variant="cta" size="sm" icon="message-circle" href="#contato" hint-size="190px,40px">Pedir orçamento</x-import>
+</nav>
+</div>
+</header>
+<section style="position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy-800) 0%,var(--navy-700) 42%,var(--blue-600) 100%);padding:96px 24px">
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.PawField" tone="light" density="8" opacity="1.4" hint-size="100%,100%"></x-import>
+<div style="position:relative;max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center">
+<div style="display:grid;gap:24px;justify-items:start">
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.Badge" tone="outlineOnDark" icon="map-pin" hint-size="180px,32px">Queimados — RJ</x-import>
+<h1 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:60px;line-height:1.06;color:#fff;text-wrap:pretty">SEU PET BEM CUIDADO. E DO JEITINHO QUE VOCÊ GOSTA.</h1>
+<p style="margin:0;font-family:var(--font-serif);font-style:italic;font-size:24px;color:var(--sky-300)">Centro de estética animal</p>
+<p style="margin:0;font-family:var(--font-sans);font-weight:500;font-size:20px;line-height:1.7;color:var(--sky-200);max-width:46ch">Banho e tosa com carinho, paciência e capricho para seu pet sair cheiroso, bem escovado e lindo de verdade.</p>
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.Button" variant="cta" size="lg" icon="message-circle" href="#contato" hint-size="240px,56px">Pedir orçamento</x-import>
+</div>
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.PhotoFrame" ratio="4 / 5" label="Foto grande e espontânea de um pet recém-finalizado, feliz e bem cuidado" hint-size="100%,460px"></x-import>
+</div>
+</section>
+<section id="servicos" style="position:relative;overflow:hidden;background:var(--surface-tint);padding:96px 24px">
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.PawField" tone="blue" density="6" hint-size="100%,100%"></x-import>
+<div style="position:relative;max-width:1160px;margin:0 auto;display:grid;gap:48px">
+<div style="display:grid;gap:24px;justify-items:center">
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.Ribbon" tone="blue" icon="scissors" hint-size="280px,56px">Serviços</x-import>
+<h2 style="margin:0;max-width:760px;text-align:center;font-family:var(--font-heading);font-weight:800;font-size:44px;line-height:1.14;letter-spacing:-0.015em;color:var(--text-title);text-wrap:pretty">TUDO PARA SEU PET SAIR LINDO, CHEIROSO E BEM CUIDADO</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px">
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.ServiceCard" icon="droplets" title="BANHO COMPLETO" description="Para deixar seu pet limpinho, cheiroso e pronto para receber muitos carinhos." hint-size="100%,220px"></x-import>
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.ServiceCard" icon="scissors" title="TOSA NA TESOURA" description="Para uma finalização mais detalhada e cheia de capricho." hint-size="100%,220px"></x-import>
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.ServiceCard" icon="wind" title="ESCOVAÇÃO COMPLETA" description="Porque pelo bem cuidado faz toda a diferença no resultado final." hint-size="100%,220px"></x-import>
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.ServiceCard" icon="truck" title="LEVA E TRAZ" description="Mais praticidade para você cuidar do seu pet sem precisar parar seu dia." hint-size="100%,220px"></x-import>
+</div>
+</div>
+</section>
+<section style="background:var(--surface-page);padding:96px 24px">
+<div style="max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center">
+<div style="display:grid;gap:20px;justify-items:start">
+<p style="margin:0;font-family:var(--font-serif);font-style:italic;font-size:20px;color:var(--blue-600)">Cuidado de verdade</p>
+<h2 style="margin:0;font-family:var(--font-heading);font-weight:800;font-size:44px;line-height:1.14;letter-spacing:-0.015em;color:var(--text-title);text-wrap:pretty">CUIDADO DE VERDADE APARECE NO RESULTADO</h2>
+<p style="margin:0;font-family:var(--font-sans);font-weight:500;font-size:17px;line-height:1.7;color:var(--text-body);max-width:52ch">Na Amigos de Patas, cada pet é acompanhado por uma pessoa especializada durante o atendimento. A gente trabalha com carinho e paciência para entregar mais do que um simples banho: um pet limpo, cheiroso, bem escovado e cheio de capricho.</p>
+<p style="margin:0;font-family:var(--font-sans);font-weight:700;font-size:24px;line-height:1.3;color:var(--navy-800);max-width:40ch">Mas o que importa é como seu pet volta para você.</p>
+</div>
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.PhotoFrame" ratio="4 / 3" label="Profissional escovando ou finalizando um pet, com foco no cuidado" hint-size="100%,360px"></x-import>
+</div>
+</section>
+<section id="depoimentos" style="background:var(--surface-tint);padding:96px 24px">
+<div style="max-width:1160px;margin:0 auto;display:grid;gap:40px">
+<h2 style="margin:0;text-align:center;font-family:var(--font-heading);font-weight:800;font-size:44px;line-height:1.14;letter-spacing:-0.015em;color:var(--text-title)">QUEM CONHECE, CONFIA</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.TestimonialCard" quote="“NÃO CONFIO EM MAIS NINGUÉM.”" author="Cliente Amigos de Patas" note="É esse tipo de confiança que queremos conquistar." hint-size="100%,240px"></x-import>
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.TestimonialCard" quote="“RECEBI FOTINHAS DELE PRA VER COMO ELE ESTAVA.”" author="Cliente Amigos de Patas" note="Você também merece ficar tranquilo enquanto seu pet está com a gente." hint-size="100%,240px"></x-import>
+</div>
+</div>
+</section>
+<section id="contato" style="position:relative;overflow:hidden;background:linear-gradient(180deg,var(--navy-800) 0%,var(--navy-900) 100%);padding:96px 24px">
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.PawField" tone="light" density="7" opacity="1.2" hint-size="100%,100%"></x-import>
+<div style="position:relative;max-width:760px;margin:0 auto;display:grid;gap:24px;justify-items:center;text-align:center">
+<h2 style="margin:0;font-family:var(--font-heading);font-weight:800;font-size:48px;line-height:1.14;letter-spacing:-0.015em;color:#fff;text-wrap:pretty">VAMOS DEIXAR SEU PET AINDA MAIS BONITO?</h2>
+<p style="margin:0;font-family:var(--font-sans);font-weight:500;font-size:19px;line-height:1.7;color:var(--sky-200);max-width:48ch">Mande uma mensagem, peça seu orçamento e descubra o melhor serviço para o seu pet.</p>
+<p style="margin:0;font-family:var(--font-sans);font-weight:700;font-size:22px;color:#fff">(21) 96811-1072 · Queimados — RJ</p>
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.Button" variant="whatsapp" size="lg" icon="message-circle" hint-size="330px,56px">Pedir orçamento pelo WhatsApp</x-import>
+</div>
+</section>
+<footer style="background:var(--surface-page);border-top:1px solid var(--border-soft);padding:48px 24px">
+<div style="max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap">
+<x-import component-from-global-scope="AmigosDePatasDesignSystem_fa6d51.Logo" src="../../assets/logo-amigos-de-patas.jpg" size="48" hint-size="240px,48px"></x-import>
+<p style="margin:0;font-family:var(--font-sans);font-weight:500;font-size:12px;color:var(--text-muted)">© 2026 Amigos de Patas Estética Animal · @amigosdepatasesteticaanimal</p>
+</div>
+</footer>
+</div>
+</x-dc>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" viewport="700x230" name="Buttons & Badges" subtitle="Amber CTA, blue primary, outline, ghost, on-dark, WhatsApp" -->
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>body{margin:0;padding:20px;background:var(--surface-page);font-family:var(--font-sans)}a{color:var(--link)}a:hover{color:var(--link-hover)}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:12px}.dark{background:var(--gradient-hero);border-radius:var(--radius-md);padding:14px 16px}</style>
+</head><body><div id="root"></div>
+<script type="text/babel">
+const { Button, IconButton, Badge } = window.AmigosDePatasDesignSystem_fa6d51;
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <div>
+    <div className="row">
+      <Button variant="cta" icon="message-circle">Pedir orçamento</Button>
+      <Button variant="primary">Ver serviços</Button>
+      <Button variant="outline">Sobre nós</Button>
+      <Button variant="ghost" iconRight="chevron-right">Saiba mais</Button>
+      <Button variant="primary" disabled>Enviado</Button>
+    </div>
+    <div className="row">
+      <Button variant="cta" size="sm">Orçamento</Button>
+      <Button variant="whatsapp" size="sm" icon="message-circle">WhatsApp</Button>
+      <IconButton icon="instagram" label="Instagram" />
+      <IconButton icon="phone" label="Telefone" variant="solid" />
+      <IconButton icon="map-pin" label="Endereço" variant="outline" />
+      <Badge tone="sky" icon="paw-print">Queimados — RJ</Badge>
+      <Badge tone="amber">10 anos</Badge>
+      <Badge tone="blue">Leva e traz</Badge>
+    </div>
+    <div className="row dark">
+      <Button variant="onDark" size="sm">Agende agora</Button>
+      <Button variant="cta" size="sm">Pedir orçamento</Button>
+      <IconButton icon="instagram" label="Instagram" variant="onDark" size="sm" />
+      <Badge tone="outlineOnDark" icon="clock">Seg a Sáb</Badge>
+    </div>
+  </div>
+);
+</script></body></html>

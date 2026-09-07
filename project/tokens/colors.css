@@ -1,0 +1,60 @@
+:root{
+/* Base scales sampled straight from the logo raster (assets/logo-amigos-de-patas.jpg):
+   ring #024EB4 · ribbon #5B7AFC · inner disc #37BCFD · dogs #E7B664 / #B99149 · paws #494A47 */
+
+/* --- Deep blue (logo ring; deep sections, headings, footer) --- */
+--navy-900:#012C64;--navy-800:#013A85;--navy-700:#0246A2;--navy-600:#024EB4;
+/* --- Periwinkle blue (logo ribbon; actions, links) --- */
+--blue-700:#3A5AE8;--blue-600:#4864D8;--blue-500:#5B7AFC;--blue-400:#8B9FFD;--blue-100:#E2E7FE;
+/* --- Cyan sky (logo inner disc; alternating sections, badges, hovers) --- */
+--sky-400:#37BCFD;--sky-300:#6FCFFE;--sky-200:#AFE5FF;--sky-100:#DFF3FE;--sky-50:#F1FAFE;
+/* --- Warm gold (the illustrated dogs; the single CTA accent) --- */
+--amber-600:#B99149;--amber-500:#E7B664;--amber-400:#F2C679;--amber-100:#FAEBCE;
+--tan-500:#E6B45D;--tan-300:#F0D6A4;
+/* --- Graphite neutrals (logo paw prints, body copy, borders) --- */
+--ink-900:#2B2C2A;--ink-700:#494A47;--ink-500:#5C5C5A;--ink-400:#8E8F8C;--ink-300:#C6C7C4;--ink-200:#E3E4E1;--ink-100:#F2F3F1;
+--white:#FFFFFF;
+/* --- Semantic --- */
+--success:#2E9E6B;--success-soft:#E3F5EC;
+--warning:#B99149;--warning-soft:#FAEBCE;
+--danger:#D9483B;--danger-soft:#FBE5E3;
+--info:var(--blue-600);--info-soft:var(--blue-100);
+--whatsapp:#25D366;
+
+/* --- Semantic aliases: text --- */
+--text-title:var(--navy-800);
+--text-body:var(--ink-700);
+--text-muted:var(--ink-500);
+--text-on-dark:var(--white);
+--text-on-dark-soft:var(--sky-200);
+--text-on-accent:var(--navy-900);
+--link:var(--blue-600);
+--link-hover:var(--navy-700);
+
+/* --- Semantic aliases: surfaces --- */
+--surface-page:var(--white);
+--surface-card:var(--white);
+--surface-tint:var(--sky-100);
+--surface-tint-2:var(--ink-100);
+--surface-sky:var(--sky-300);
+--surface-deep:var(--navy-800);
+--surface-brand:var(--blue-600);
+--gradient-hero:linear-gradient(135deg,var(--navy-900) 0%,var(--navy-700) 45%,var(--blue-500) 100%);
+--gradient-deep:linear-gradient(180deg,var(--navy-800) 0%,var(--navy-900) 100%);
+--gradient-sky:linear-gradient(180deg,var(--sky-100) 0%,var(--white) 100%);
+
+/* --- Semantic aliases: lines + controls --- */
+--border-soft:var(--ink-200);
+--border-sky:var(--sky-200);
+--border-strong:var(--navy-800);
+--focus-ring:var(--blue-500);
+--btn-primary-bg:var(--blue-600);
+--btn-primary-bg-hover:var(--blue-700);
+--btn-primary-fg:var(--white);
+--btn-cta-bg:var(--amber-500);
+--btn-cta-bg-hover:var(--amber-600);
+--btn-cta-fg:var(--navy-900);
+--btn-ghost-fg:var(--navy-800);
+--paw-ink:var(--ink-900);
+--paw-ink-on-dark:var(--sky-300);
+}

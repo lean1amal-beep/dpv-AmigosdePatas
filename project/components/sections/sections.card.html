@@ -1,0 +1,24 @@
+<!-- @dsCard group="Components" viewport="700x340" name="Section blocks" subtitle="Section heading, service card, testimonial, FAQ row" -->
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>body{margin:0;padding:20px;background:var(--surface-page);font-family:var(--font-sans)}a{color:var(--link)}a:hover{color:var(--link-hover)}</style>
+</head><body><div id="root"></div>
+<script type="text/babel">
+const { SectionHeading, ServiceCard, TestimonialCard, FaqItem } = window.AmigosDePatasDesignSystem_fa6d51;
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <div style={{display:'grid',gap:20}}>
+    <SectionHeading align="left" size="sm" kicker="Cuidado de verdade" title="VOCÊ PERCEBE O CAPRICHO NOS DETALHES" lead="Não é só sobre usar produtos caros. É sobre saber fazer." />
+    <div style={{display:'grid',gridTemplateColumns:'1fr 1.2fr',gap:16,alignItems:'start'}}>
+      <ServiceCard icon="droplets" title="Banho completo" description="Para deixar seu pet limpinho, cheiroso e pronto para receber muitos carinhos." />
+      <TestimonialCard quote="“NÃO CONFIO EM MAIS NINGUÉM.”" author="Cliente Amigos de Patas" meta="Cliente há 10 anos" note="É esse tipo de confiança que queremos conquistar." />
+    </div>
+    <div style={{display:'grid',gap:10}}>
+      <FaqItem defaultOpen question="VOCÊS FAZEM LEVA E TRAZ?" answer="Sim. Temos o serviço de leva e traz. Chame pelo WhatsApp para consultar a disponibilidade e as condições para o seu endereço." />
+      <FaqItem question="COMO FAÇO PARA PEDIR UM ORÇAMENTO?" answer="Chame a gente pelo WhatsApp e conte o serviço que você precisa." />
+    </div>
+  </div>
+);
+</script></body></html>
