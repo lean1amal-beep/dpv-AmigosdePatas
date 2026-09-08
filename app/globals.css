@@ -1,0 +1,272 @@
+:root {
+  /* Base scales sampled from the logo raster:
+     ring #024EB4 · ribbon #5B7AFC · inner disc #37BCFD · dogs #E7B664 / #B99149 · paws #494A47 */
+
+  /* --- Deep blue (logo ring; deep sections, headings, footer) --- */
+  --navy-900: #012c64;
+  --navy-800: #013a85;
+  --navy-700: #0246a2;
+  --navy-600: #024eb4;
+  /* --- Periwinkle blue (logo ribbon; actions, links) --- */
+  --blue-700: #3a5ae8;
+  --blue-600: #4864d8;
+  --blue-500: #5b7afc;
+  --blue-400: #8b9ffd;
+  --blue-100: #e2e7fe;
+  /* --- Cyan sky (logo inner disc; alternating sections, badges, hovers) --- */
+  --sky-400: #37bcfd;
+  --sky-300: #6fcffe;
+  --sky-200: #afe5ff;
+  --sky-100: #dff3fe;
+  --sky-50: #f1fafe;
+  /* --- Warm gold (the illustrated dogs; the single CTA accent) --- */
+  --amber-600: #b99149;
+  --amber-500: #e7b664;
+  --amber-400: #f2c679;
+  --amber-100: #faebce;
+  --tan-500: #e6b45d;
+  --tan-300: #f0d6a4;
+  /* --- Graphite neutrals (logo paw prints, body copy, borders) --- */
+  --ink-900: #2b2c2a;
+  --ink-700: #494a47;
+  --ink-500: #5c5c5a;
+  --ink-400: #8e8f8c;
+  --ink-300: #c6c7c4;
+  --ink-200: #e3e4e1;
+  --ink-100: #f2f3f1;
+  --white: #ffffff;
+  /* --- Semantic --- */
+  --success: #2e9e6b;
+  --success-soft: #e3f5ec;
+  --warning: #b99149;
+  --warning-soft: #faebce;
+  --danger: #d9483b;
+  --danger-soft: #fbe5e3;
+  --info: var(--blue-600);
+  --info-soft: var(--blue-100);
+  --whatsapp: #25d366;
+
+  /* --- Semantic aliases: text --- */
+  --text-title: var(--navy-800);
+  --text-body: var(--ink-700);
+  --text-muted: var(--ink-500);
+  --text-on-dark: var(--white);
+  --text-on-dark-soft: var(--sky-200);
+  --text-on-accent: var(--navy-900);
+  --link: var(--blue-600);
+  --link-hover: var(--navy-700);
+
+  /* --- Semantic aliases: surfaces --- */
+  --surface-page: var(--white);
+  --surface-card: var(--white);
+  --surface-tint: var(--sky-100);
+  --surface-tint-2: var(--ink-100);
+  --surface-sky: var(--sky-300);
+  --surface-deep: var(--navy-800);
+  --surface-brand: var(--blue-600);
+  --gradient-hero: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-700) 45%, var(--blue-500) 100%);
+  --gradient-deep: linear-gradient(180deg, var(--navy-800) 0%, var(--navy-900) 100%);
+  --gradient-sky: linear-gradient(180deg, var(--sky-100) 0%, var(--white) 100%);
+
+  /* --- Semantic aliases: lines + controls --- */
+  --border-soft: var(--ink-200);
+  --border-sky: var(--sky-200);
+  --border-strong: var(--navy-800);
+  --focus-ring: var(--blue-500);
+  --btn-primary-bg: var(--blue-600);
+  --btn-primary-bg-hover: var(--blue-700);
+  --btn-primary-fg: var(--white);
+  --btn-cta-bg: var(--amber-500);
+  --btn-cta-bg-hover: var(--amber-600);
+  --btn-cta-fg: var(--navy-900);
+  --btn-ghost-fg: var(--navy-800);
+  --paw-ink: var(--ink-900);
+  --paw-ink-on-dark: var(--sky-300);
+
+  /* --- Typography (font families are supplied by next/font in layout.js) --- */
+  --font-display: var(--font-permanent-marker), "Bradley Hand", cursive;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-quicksand), "Trebuchet MS", system-ui, sans-serif;
+  --font-body: var(--font-sans);
+  --font-heading: var(--font-montserrat), var(--font-sans);
+
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.875rem;
+  --text-3xl: 2.375rem;
+  --text-4xl: 3rem;
+  --text-5xl: 3.75rem;
+  --text-6xl: 4.75rem;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --leading-tight: 1.06;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.7;
+  --tracking-tight: -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.06em;
+  --tracking-label: 0.14em;
+
+  --type-display-hero: var(--weight-regular) var(--text-6xl) / var(--leading-tight) var(--font-display);
+  --type-display-section: 800 var(--text-4xl) / 1.1 var(--font-heading);
+  --type-display-small: var(--weight-bold) var(--text-xl) / 1.25 var(--font-heading);
+  --type-tagline: italic var(--weight-regular) var(--text-xl) / 1.35 var(--font-serif);
+  --type-quote: italic var(--weight-medium) var(--text-lg) / var(--leading-snug) var(--font-serif);
+  --type-heading: var(--weight-bold) var(--text-2xl) / 1.2 var(--font-sans);
+  --type-subheading: var(--weight-bold) var(--text-lg) / 1.3 var(--font-sans);
+  --type-body: var(--weight-medium) var(--text-md) / var(--leading-relaxed) var(--font-sans);
+  --type-body-sm: var(--weight-medium) var(--text-sm) / var(--leading-normal) var(--font-sans);
+  --type-label: var(--weight-bold) var(--text-xs) / 1.2 var(--font-sans);
+
+  /* --- Spacing --- */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  --gutter: var(--space-6);
+  --section-y: var(--space-24);
+  --section-y-sm: var(--space-16);
+  --container: 1160px;
+  --container-narrow: 760px;
+  --card-pad: var(--space-6);
+  --card-pad-lg: var(--space-8);
+  --stack-tight: var(--space-3);
+  --stack: var(--space-5);
+  --stack-loose: var(--space-8);
+
+  /* --- Shape --- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+  --radius-circle: 50%;
+  --radius-card: var(--radius-lg);
+  --radius-control: var(--radius-pill);
+  --radius-media: var(--radius-lg);
+
+  --border-width: 2px;
+  --border-width-thick: 3px;
+
+  --shadow-xs: 0 1px 2px rgba(18, 41, 77, 0.08);
+  --shadow-sm: 0 2px 8px rgba(18, 41, 77, 0.08);
+  --shadow-md: 0 8px 24px rgba(18, 41, 77, 0.1);
+  --shadow-lg: 0 18px 48px rgba(18, 41, 77, 0.16);
+  --shadow-cta: 0 8px 20px rgba(217, 154, 36, 0.32);
+  --shadow-inset-sky: inset 0 0 0 2px var(--sky-200);
+  --ring-focus: 0 0 0 3px rgba(59, 124, 232, 0.35);
+  --scrim-photo: linear-gradient(180deg, rgba(18, 41, 77, 0) 40%, rgba(18, 41, 77, 0.72) 100%);
+  --blur-glass: blur(10px);
+
+  /* --- Motion --- */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 340ms;
+  --dur-reveal: 600ms;
+  --ease-standard: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --transition-control: background-color var(--dur-base) var(--ease-standard),
+    color var(--dur-base) var(--ease-standard), transform var(--dur-fast) var(--ease-bounce),
+    box-shadow var(--dur-base) var(--ease-standard);
+  --lift-hover: translateY(-2px);
+  --press-scale: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 1ms;
+    --dur-base: 1ms;
+    --dur-slow: 1ms;
+    --dur-reveal: 1ms;
+    --lift-hover: none;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--surface-page);
+  font-family: var(--font-sans);
+  color: var(--text-body);
+}
+
+a {
+  color: var(--link);
+}
+a:hover {
+  color: var(--link-hover);
+}
+
+::selection {
+  background: var(--sky-200);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 1120px) {
+  .nav-links {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --text-4xl: 2.25rem;
+    --text-3xl: 1.875rem;
+    --text-2xl: 1.5rem;
+    --section-y: var(--space-16);
+    --section-y-sm: var(--space-12);
+    --gutter: var(--space-4);
+  }
+}
